@@ -187,7 +187,7 @@ html:not(.js) .ghint,.gstage:not(.live) .ghint{display:none}
 .gline{stroke:var(--mute);stroke-width:1}@supports (background:color-mix(in srgb,red,red)){.gline{stroke:color-mix(in srgb,var(--ink) 40%,transparent)}}.gdot{fill:var(--accent);stroke:var(--bg);stroke-width:1.5}
 .gpin{position:absolute;left:0;top:0;opacity:0;transition:opacity .35s ease;white-space:nowrap;text-align:center;font-size:.875rem;line-height:1.3;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:5px 9px}@supports (background:color-mix(in srgb,red,red)){.gpin{background:color-mix(in srgb,var(--bg) 90%,transparent)}}
 .gpin b{display:block;font-weight:600}.gpin span{display:block;color:var(--mute)}
-.gzoom{position:absolute;z-index:7;left:clamp(18px,4vw,40px);bottom:clamp(60px,12vh,120px);max-width:30ch;opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
+.gzoom{position:absolute;z-index:7;left:clamp(18px,4vw,40px);bottom:clamp(60px,12vh,120px);max-width:30ch;pointer-events:none;opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
 .gzoom.on{opacity:1;transform:none}
 .gzoom h2{margin:0;font-weight:500;font-size:clamp(1.9rem,4vw,3.4rem);line-height:1.04;letter-spacing:-.03em;color:var(--ink)}
 .gzoom p{margin:12px 0 0;color:var(--mute);font-size:clamp(1rem,1.1vw,1.1rem)}
